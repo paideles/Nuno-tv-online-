@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Stream Brasil TV</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+<h1>📺 Stream Brasil TV</h1>
+</header>
+
+
+<div class="player">
+
+<video id="video" controls></video>
+
+<div id="titulo">Escolha algo para assistir</div>
+
+</div>
+
+
+<div class="search-area">
+
+<input 
+id="search-bar"
+type="text"
+placeholder="🔎 Pesquisar..."
+onkeyup="filtrar()">
+
+</div>
+
+
+<div id="home">
+
+<div class="pasta" onclick="abrir('brasil')">
+🇧🇷 Canais do Brasil
+</div>
+
+<div class="pasta" onclick="abrir('infantil')">
+👶 Desenhos
+</div>
+
+<div class="pasta" onclick="abrir('tv')">
+📺 TV ao Vivo
+</div>
+
+<div class="pasta" onclick="abrir('filmes')">
+🎬 Filmes
+</div>
+
+</div>
+
+
+<div id="biblioteca">
+
+<button onclick="voltar()">⬅ Voltar</button>
+
+<div class="grid" id="conteudo"></div>
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
